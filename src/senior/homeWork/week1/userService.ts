@@ -1,3 +1,11 @@
+/* 
+Full mini module: 
+  ApiClient 
+  + validator 
+  + mapper 
+  + cache 
+*/
+
 class ApiClient {
   async get(url: string): Promise<unknown> {
     const response = await fetch(url);
